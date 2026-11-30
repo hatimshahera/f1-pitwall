@@ -1,15 +1,15 @@
 {
   "year": 2026,
-  "raceName": "Qatar Grand Prix",
-  "round": 22,
-  "circuit": "Lusail",
-  "country": "Qatar",
-  "date": "2026-11-29T16:00:00Z",
+  "raceName": "Abu Dhabi Grand Prix",
+  "round": 23,
+  "circuit": "Yas Marina",
+  "country": "United Arab Emirates",
+  "date": "2026-12-06T13:00:00Z",
   "sessions": [
     {
       "name": "Race",
-      "startsAt": "2026-11-29T16:00:00Z"
+      "startsAt": "2026-12-06T13:00:00Z"
     }
   ],
-  "generatedAt": "2026-11-23T19:40:33Z"
+  "generatedAt": "2026-11-30T20:39:32Z"
 }
